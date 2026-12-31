@@ -1,0 +1,13 @@
+DUONG VE LANG - credits and licences
+
+3D characters, houses and animals were made with TripoSG and Hunyuan3D-Paint, then edited in Blender (files were changed).
+Tencent Hunyuan 3D 2.0 is licensed under the Tencent Hunyuan 3D 2.0 Community License Agreement, Copyright (c) 2025 Tencent. All Rights Reserved. The trademark rights of "Tencent Hunyuan" are owned by Tencent or its affiliate.
+Full text: LICENSE-Hunyuan3D.txt and NOTICE-Hunyuan3D.txt.
+Tencent is not affiliated with, associated with, sponsoring or endorsing this game.
+These 3D assets may not be used, copied, distributed or displayed in the European Union, the United Kingdom or South Korea, may not be used to improve any other AI model, and are subject to the Acceptable Use Policy in the licence (sections 5a, 5b, 5c).
+
+Code library: three.js r187 (MIT), https://github.com/mrdoob/three.js
+Fonts: Lora, Be Vietnam Pro (SIL Open Font License 1.1)
+Human motion: Quaternius Universal Animation Library 1, 2 (CC0). Plants and rocks: Quaternius Stylized Nature (CC0)
+Music (CC0, opengameart.org): Town Theme RPG, Victory Theme for RPG (cynicmusic); The Field Of Dreams (pauliuw); Mirror Lake, Fantasy Orchestral Theme (Joth); Desert Calmness and Fighting; Cold Silence
+Sound (CC0): Forest Ambience, Wind Whoosh Loop (opengameart.org); Impact Sounds, RPG Audio (Kenney); Freesound 852167, 447540, 618108, 342932
